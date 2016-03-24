@@ -15,6 +15,6 @@ Player will have a medium size grid map with 1-10 horizontal and A-J vertical. P
 #Gameplay
 
 #Assets
-https://battleship-game.org/en/id55508432
+
 
 ![](wiki/images/battleshipboard.jpg)
