@@ -16,7 +16,7 @@ By using this game flow, you may know how the game actually run and it is really
 Player will have a medium size grid map with 1-10 horizontal and A-J vertical. Player needs to locate their ship, the space it takes of every ship are different. When the players start the game, it will show opponent map with invisible ship. Both players will click the grid to reveal opponent ships, those clicked grid will become grey color (unavailable). If clicked grid is ship location, the ship will become red color means being destroyed. When the game end, it will show the winner name and how many clicked used by winner.
 
 #Gameplay
-
+Battleship is a strategy game. It involves two player at the same time. At the beginning, both player need to locate they own ship on the map.It has two version which are Russian and classic. Different version have different kind of ship. A better position on the board will increase the chances to win the game. After locate they ship on the map, player will start to guess the opponent ship's location. Ever click on the map will reveal the location and if the player hit the ship it will appear a X mark and player who hit the ship  get one more turn to guess.
 #Assets
 
 
