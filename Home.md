@@ -1,2 +1,20 @@
-Welcome to the Battleship wiki!
 ![Battleship](https://i.ytimg.com/vi/ubRXDuHUcNk/maxresdefault.jpg)
+Welcome to the Battleship wiki!
+
+# Team and Title
+Our team is named Lab01_Team01 and was formed by leader Lim Kai Wen followed by Felix Ung and Yong Kai Xiang. Here, we are going to create a very simple and classic game named Battleship.
+
+# Overview of the gameplay
+This game will have two player to play with, both player use up their strategy to guess what is the exactly location of opponent’s ship. The game platform will be target as a web-based platform. It is a simple and easy graphics for a better user experience and nervous background sound.
+
+#Gamescreen and Flow
+
+#User Interface
+Player will have a medium size grid map with 1-10 horizontal and A-J vertical. Player needs to locate their ship, the space it takes of every ship are different. When the players start the game, it will show opponent map with invisible ship. Both players will click the grid to reveal opponent ships, those clicked grid will become grey color (unavailable). If clicked grid is ship location, the ship will become red color means being destroyed. When the game end, it will show the winner name and how many clicked used by winner.
+
+#Gameplay
+
+#Assets
+
+
+![](wiki/images/battleshipboard.jpg)
