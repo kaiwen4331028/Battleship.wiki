@@ -9,6 +9,8 @@ This game will have two player to play with, both player use up their strategy t
 
 #Gamescreen and Flow
 ![Game screens and flow](wiki/images/gameflow.jpg)
+By using this game flow, you may know how the game actually run and it is really easy. It is fun that when you hit your opponents and you also will be reward an extra chance to continue it. The less move you proceed, the higher score you will got.
+
 #User Interface
 Player will have a medium size grid map with 1-10 horizontal and A-J vertical. Player needs to locate their ship, the space it takes of every ship are different. When the players start the game, it will show opponent map with invisible ship. Both players will click the grid to reveal opponent ships, those clicked grid will become grey color (unavailable). If clicked grid is ship location, the ship will become red color means being destroyed. When the game end, it will show the winner name and how many clicked used by winner.
 
