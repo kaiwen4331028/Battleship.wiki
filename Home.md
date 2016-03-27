@@ -9,7 +9,7 @@ This game will have two player to play with, both player use up their strategy t
 
 #Gamescreen and Flow
 ![Game screens and flow](wiki/images/gameflow.jpg)
-By using this game flow, you may know how the game actually run and it is really easy. It is fun that when you hit your opponents and you also will be reward an extra chance to continue it. The less move you proceed, the higher score you will got.
+By using this game flow, you may know how the game actually run and it is really easy. It is fun that when you hit your opponents and you also will be reward an extra chance to continue it. The less move you proceed, you are stronger than your opponents!
 ![](wiki/images/gamescreen.jpg)
 This is the basic game screen of Battleship. The dot there means that you did not manage to hit your opponents, but if there is a X shows on the screen, meaning that you are hit your opponents.
 
