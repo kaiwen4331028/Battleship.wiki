@@ -20,5 +20,5 @@ Player will have a medium size grid map with 1-10 horizontal and A-J vertical. P
 Battleship is a strategy game. It involves two player at the same time. At the beginning, both player need to locate they own ship on the map. Player cannot locate the ship near to each other, it mush have one column between each ship.It has two version which are Russian and classic. Different version have different kind and number of ship. A better position on the board will increase the chances to win the game. After locate they ship on the map, player will start to guess the opponent ship's location. Ever click on the map will reveal the location and if the player hit the ship it will appear a X mark and player who hit the ship  get one more turn to guess. The player who can complete eliminate all opponents's ship faster, the player win the game. Player also can play this game with their friend by copy the link given by the battleship and share it to your friend. When the user open the link, the battle begin.
 #Assets
 
-
+![](wiki/images/1.jpg)
 ![](wiki/images/battleshipboard.jpg)
