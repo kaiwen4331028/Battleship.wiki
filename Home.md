@@ -32,9 +32,6 @@ Battleship is a strategy game. It involves two player at the same time. At the b
 8. Instructions
 9. Rules
 
-#What is missing ?
-Cannot run the programme and have error on C#.
-
 
 ![](wiki/images/1.jpg)
 ![](wiki/images/battleshipboard.jpg)
