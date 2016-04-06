@@ -59,7 +59,7 @@ The different AI levels.
 
 The AIPlayer is a type of player. It can randomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles
 
-****AttackResults.CS****
+**AttackResults.CS**
 
 AttackResult gives the result after a shot has been made.
 
