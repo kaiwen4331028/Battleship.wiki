@@ -1,3 +1,6 @@
+Coding Standard
+Here, we are using C# as our programming language since we just learn Object Oriented Programming previous semester.
+
 **DeploymentController.CS**
 
 The DeploymentController controls the players actions during the deployment phase. 
